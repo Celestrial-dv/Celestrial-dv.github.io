@@ -71,6 +71,10 @@
 
   .cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left;}
   @media (max-width:760px){.cap-grid{grid-template-columns:1fr;}}
+  /* Selected Work 4개 카드용 - 다른 .cap-grid는 3열 유지 */
+  .cap-grid.cap-grid-4{grid-template-columns:repeat(4,1fr);}
+  @media (max-width:1000px){.cap-grid.cap-grid-4{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:760px){.cap-grid.cap-grid-4{grid-template-columns:1fr;}}
   .cap{border-radius:16px;padding:30px 26px;min-height:200px;display:flex;flex-direction:column;}
   .cap .cap-lab{font-size:.75rem;font-weight:700;letter-spacing:.08em;padding:4px 12px;border-radius:20px;align-self:flex-start;margin-bottom:22px;}
   .cap h3{font-size:1.4rem;font-weight:800;margin:0 0 12px;}
@@ -352,7 +356,7 @@
   <p class="eyebrow">Selected Work</p>
   <h2 class="sec-h">주요 프로젝트, 구조화 설계 방식</h2>
   <p class="sec-lead">실제 운영 사이트와 실행 화면으로 아키텍처·프로세스·데이터 역량을 증명합니다.</p>
-  <div class="cap-grid">
+  <div class="cap-grid cap-grid-4">
     <div class="cap a">
       <span class="cap-lab">01</span>
       <h3>K-Beauty</h3>
@@ -367,6 +371,11 @@
       <span class="cap-lab">03</span>
       <h3>ExWS</h3>
       <p>무선 자재관리 시스템 · 현장 · 데이터 · <br>프로세스</p>
+    </div>
+    <div class="cap c">
+      <span class="cap-lab">05</span>
+      <h3>VIGET</h3>
+      <p>AI 이미지 제작 에이전트 · 템플릿 · AI 추천</p>
     </div>
   </div>
   <p style="color:var(--muted);margin-top:26px;font-size:.95rem;">
@@ -588,7 +597,7 @@
     <div class="m"><p class="lab">SITE</p><p class="val"><a href="https://viget.app/" target="_blank" rel="noopener">viget.app</a></p></div>
   </div>
 
-  <p class="bg-note">NanoBanana 운영 구조를 기반으로, 경쟁 서비스 대비 부족한 기능을 독립 도메인의 별도 서비스로 분리했습니다.</p>
+  <p class="bg-note">NanoBanana의 프롬프트·템플릿 자산과 운영 경험을 확장해, viget.app 독립 도메인의 AI 이미지 제작 서비스로 새롭게 설계했습니다.</p>
 
   <p class="bg-note" style="margin-top:8px;">Core Service — 템플릿과 AI 에이전트로 입력은 줄이고, 결과는 정교하게.</p>
   <div class="cap-grid" style="margin-bottom:24px;">
@@ -662,27 +671,27 @@
 
   <div class="ev hot">
     <div class="cap-name">ARCHITECTURE</div>
-    <div class="proof">K-Beauty · NanoBanana · Library</div>
+    <div class="proof">K-Beauty · NanoBanana · Library · VIGET</div>
     <div class="why">서비스 경계 · 계층 · SSOT · 권한</div>
   </div>
   <div class="ev">
     <div class="cap-name">PROCESS / PM</div>
-    <div class="proof">ExWS · NanoBanana · Kiosk</div>
+    <div class="proof">ExWS · NanoBanana · Kiosk · VIGET</div>
     <div class="why">업무 흐름 · 책임 · 우선순위 · 통합</div>
   </div>
   <div class="ev">
     <div class="cap-name">DATA / REFACTOR</div>
-    <div class="proof">K-Beauty · Prompt Brain · Library</div>
+    <div class="proof">K-Beauty · Prompt Brain · Library · VIGET</div>
     <div class="why">스키마 · 정규화 · PK · 모듈</div>
   </div>
   <div class="ev">
     <div class="cap-name">IMPLEMENTATION</div>
-    <div class="proof">NanoBanana · Kiosk · Library</div>
+    <div class="proof">NanoBanana · Kiosk · Library · VIGET</div>
     <div class="why">웹 / API / Python / Qt 직접 구현·연결</div>
   </div>
   <div class="ev">
     <div class="cap-name">OPERATION / QA</div>
-    <div class="proof">K-Beauty · NanoBanana · ExWS · Library</div>
+    <div class="proof">K-Beauty · NanoBanana · ExWS · Library · VIGET</div>
     <div class="why">로그 · 상태 · 테스트 · 정량 성과</div>
   </div>
 
