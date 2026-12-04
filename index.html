@@ -139,6 +139,18 @@
     .mobile-run-grid .ppt-mobile img{height:147%;left:-20%;top:-36%;}
   }
 
+  /* PROJECT 05 VIGET 실행화면 - 이미지에 카드 틀 포함, .run-shot 틀 미사용 */
+  .mva-pc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;}
+  .mva-m-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+  .mva-shot{margin:0;}
+  .mva-shot>img{width:100%;height:auto;display:block;}
+  .mva-shot figcaption{padding:2px 4px 3px;font-size:.78rem;font-weight:700;text-align:center;}
+  @media (max-width:900px){.mva-pc-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media (max-width:640px){
+    .mva-pc-grid,.mva-m-grid{grid-template-columns:minmax(0,1fr);}
+    .mva-m-grid .mva-shot{width:100%;max-width:320px;margin:0 auto;}
+  }
+
   .flow{position:relative;display:flex;justify-content:space-between;gap:16px;margin:0 0 34px;}
   .flow-line{position:absolute;top:22px;left:9%;right:9%;height:2px;background:var(--line);z-index:0;}
   .flow-step{position:relative;z-index:1;flex:1;text-align:center;padding:0 6px;}
@@ -593,11 +605,20 @@
   </div>
 
   <div class="run-gallery">
-    <div class="run-gallery-head"><h4>VIGET 실행화면</h4><p>실제 운영 화면</p></div>
-    <div class="library-run-grid">
-      <figure class="run-shot"><img src="assets/mva-home.jpg" alt="VIGET 맞춤 추천 홈 화면" loading="lazy"><figcaption>맞춤 추천 홈</figcaption></figure>
-      <figure class="run-shot"><img src="assets/mva-catalog.jpg" alt="VIGET 자료 탐색 화면" loading="lazy"><figcaption>자료 탐색</figcaption></figure>
-      <figure class="run-shot"><img src="assets/mva-studio.jpg" alt="VIGET 이미지 스튜디오 광고/홍보 요청 화면" loading="lazy"><figcaption>이미지 스튜디오</figcaption></figure>
+    <div class="run-gallery-head"><h4>VIGET PC 실행화면</h4><p>실제 운영 화면</p></div>
+    <div class="mva-pc-grid">
+      <figure class="mva-shot"><img src="assets/mva-pc-home.png" alt="VIGET PC 맞춤 추천 홈 화면" loading="lazy"><figcaption>맞춤 추천 홈</figcaption></figure>
+      <figure class="mva-shot"><img src="assets/mva-pc-recommend.png" alt="VIGET PC 맞춤 추천 목록 화면" loading="lazy"><figcaption>맞춤 추천 목록</figcaption></figure>
+      <figure class="mva-shot"><img src="assets/mva-pc-studio.png" alt="VIGET PC 이미지 스튜디오 광고/홍보 요청 화면" loading="lazy"><figcaption>이미지 스튜디오</figcaption></figure>
+      <figure class="mva-shot"><img src="assets/mva-pc-plans.png" alt="VIGET PC 요금제 선택 화면" loading="lazy"><figcaption>요금제 선택</figcaption></figure>
+    </div>
+  </div>
+  <div class="run-gallery">
+    <div class="run-gallery-head"><h4>VIGET 모바일 실행화면</h4><p>실제 운영 화면</p></div>
+    <div class="mva-m-grid">
+      <figure class="mva-shot"><img src="assets/mva-m-popup.png" alt="VIGET 모바일 팝업 배너 화면" loading="lazy"><figcaption>팝업 배너</figcaption></figure>
+      <figure class="mva-shot"><img src="assets/mva-m-home.png" alt="VIGET 모바일 홈과 사용자 메뉴 화면" loading="lazy"><figcaption>홈 · 사용자 메뉴</figcaption></figure>
+      <figure class="mva-shot"><img src="assets/mva-m-credits.png" alt="VIGET 모바일 크레딧 충전 화면" loading="lazy"><figcaption>크레딧 충전</figcaption></figure>
     </div>
   </div>
 
