@@ -565,6 +565,48 @@
   </div>
 </section>
 
+<!-- PROJECT 05 VIGET · MVA -->
+<section class="wrap proj">
+  <p class="proj-tag">PROJECT 05 · VIGET · MVA</p>
+  <h2>VIGET — AI 이미지 제작 에이전트 (MY VISUAL AGENT)</h2>
+  <p class="sec-lead">사용자가 실제 프롬프트 DB에서 검색·열람·선택한 기록으로 홈 추천을 만들고, 선택 자료·한 줄 요청·참고 이미지로 기획 → 이미지 → 재수정 · AI 추천까지 하나의 흐름으로 연결했습니다.</p>
+  <div class="meta-row">
+    <div class="m"><p class="lab">PERIOD</p><p class="val">2026.09 – 현재</p></div>
+    <div class="m"><p class="lab">ROLE</p><p class="val">PM · Architecture · Full-Stack</p></div>
+    <div class="m"><p class="lab">SITE</p><p class="val"><a href="https://viget.app/" target="_blank" rel="noopener">viget.app</a></p></div>
+  </div>
+
+  <p class="bg-note">NanoBanana 운영 구조를 기반으로, 경쟁 서비스 대비 부족한 기능을 독립 도메인의 별도 서비스로 분리했습니다.</p>
+  <div class="flow">
+    <div class="flow-line"></div>
+    <div class="flow-step"><div class="flow-num">01</div><h4>요청 · 자료</h4><p>한 줄 요청 · 선택 자료 · 첨부</p></div>
+    <div class="flow-step"><div class="flow-num">02</div><h4>분류 · 에이전트</h4><p>콘텐츠 타입 판정 · 가이드 선택</p></div>
+    <div class="flow-step"><div class="flow-num">03</div><h4>기획 확인</h4><p>완성 프롬프트 · 10개 제작 요소</p></div>
+    <div class="flow-step hot"><div class="flow-num">04</div><h4>결과</h4><p>이미지 생성 · 재수정 · AI 추천</p></div>
+  </div>
+
+  <div class="layers">
+    <div class="layer"><p class="llab">WEB / SSR</p><p>PHP SSR + JS<br>한국어 · 영어<br>반응형 · 모바일</p></div>
+    <div class="layer navy"><p class="llab">DISCOVERY</p><p>검색 · 행동 기록<br>사용자 기반 자동 추천<br>본문 색인</p></div>
+    <div class="layer"><p class="llab">AI STUDIO</p><p>선택 모델 제공자 기획<br>광고/홍보 · 음식 자동 템플릿<br>SNS · 카드뉴스</p></div>
+    <div class="layer"><p class="llab">CONFIG / OPS</p><p>단일 환경설정<br>작업 추적 · 복구<br>SEO 검색 노출 모듈</p></div>
+  </div>
+
+  <div class="run-gallery">
+    <div class="run-gallery-head"><h4>VIGET 실행화면</h4><p>실제 운영 화면</p></div>
+    <div class="library-run-grid">
+      <figure class="run-shot"><img src="assets/mva-home.jpg" alt="VIGET 맞춤 추천 홈 화면" loading="lazy"><figcaption>맞춤 추천 홈</figcaption></figure>
+      <figure class="run-shot"><img src="assets/mva-catalog.jpg" alt="VIGET 자료 탐색 화면" loading="lazy"><figcaption>자료 탐색</figcaption></figure>
+      <figure class="run-shot"><img src="assets/mva-studio.jpg" alt="VIGET 이미지 스튜디오 광고/홍보 요청 화면" loading="lazy"><figcaption>이미지 스튜디오</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:30px;">
+    <p class="plab">설계 원칙</p>
+    <p>기능별 폴더·파일을 세분화·모듈화·구조화해, 한 모듈을 고쳐도 다른 모듈에 영향이 없는 구조로 운영합니다.</p>
+  </div>
+</section>
+
 <!-- EVIDENCE MAP (p.17) -->
 <section id="evidence" class="wrap">
   <p class="eyebrow">Evidence Map</p>
