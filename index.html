@@ -318,6 +318,192 @@ html[lang=en] .hero .intro{max-width:34em}
   }
 }
 </style>
+<style id="six-project-cards-visual-proposal">/* Integrated six-card visual proposal. No production changes. */
+@media screen{
+ .home{grid-template-rows:minmax(0,1.22fr) clamp(48px,7.2vh,82px) minmax(0,2.24fr) clamp(52px,8.1vh,86px)}
+ .hero-copy{padding-block:clamp(6px,1vh,12px)}
+ .hero h1{font-size:clamp(29px,3.85vw,64px)}
+ html[lang=en] .hero h1{font-size:clamp(28px,3.65vw,62px)}
+ .hero .name{margin-top:clamp(6px,1.3vh,15px)}
+ .hero .hero-cta{margin-top:clamp(6px,1.2vh,14px)}
+ .work{gap:clamp(8px,1vh,13px);padding-top:clamp(10px,1.5vh,16px)}
+ .work .section-head{padding-bottom:7px;border-bottom:1px solid var(--line)}
+ .work .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(8px,1vw,14px);min-height:0}
+ .work .project,.work .project:first-child,.work .project:nth-child(2){
+   grid-column:auto;grid-row:auto;position:relative;isolation:isolate;display:block;overflow:hidden;
+   border:1px solid #dbdcd3;border-radius:6px;padding:0;min-height:0;
+   background:#23372e;color:#fffefa;box-shadow:0 2px 6px #18261e0c;
+ }
+ .work .project .visual{
+   position:absolute;inset:0;border:none;border-radius:0;width:100%;height:100%;z-index:-2;
+ }
+ .work .project .visual .crop{transition:transform .3s ease}
+ .work .project:not(.coming-project)::before{
+   content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+   background:linear-gradient(180deg,rgba(11,22,17,0) 24%,rgba(14,24,20,.09) 43%,rgba(12,23,18,.64) 71%,rgba(13,24,19,.93) 100%);
+ }
+ .work .project:hover .visual{filter:none}
+ .work .project:hover .visual .crop{transform:translate(-50%,-50%) scale(1.025)}
+ .work .project figcaption{
+   position:absolute;inset:auto 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;
+   grid-template-rows:auto auto;align-items:end;column-gap:8px;row-gap:1px;
+   padding:8px 16px 10px;min-width:0;color:#fffefa;background:none;pointer-events:none;
+ }
+ .work .project figcaption strong{font-size:clamp(17px,1.65vw,25px);letter-spacing:-.04em;line-height:1.15;font-weight:800;text-shadow:0 1px 2px #0f1b1a65}
+ .work .project figcaption small{font-size:clamp(10px,.9vw,13px);line-height:1.25;color:#f1f2ec;white-space:normal;overflow:visible;text-overflow:clip;font-weight:500;text-shadow:0 1px 3px #0a130e95}
+ .work .project figcaption .arrow{position:static;grid-column:2;grid-row:1/3;justify-self:end;align-self:center;color:#eef5eb;font-size:21px;line-height:1}
+ .work .project:not(.coming-project):hover,.work .project:not(.coming-project):focus-visible{border-color:#58765f;box-shadow:0 3px 12px #18261e20}
+ .work .coming-project{
+   background:radial-gradient(ellipse at 54% 36%,#4a6650 0%,#334b3f 45%,#263c32 78%,#22362e 100%);
+   border-color:#627760;cursor:default;
+ }
+ .coming-top{
+   position:absolute;inset:11px 15px auto;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:4px;
+   color:#ccdcca;font-size:clamp(8px,.72vw,10px);font-weight:800;letter-spacing:.17em;white-space:nowrap;
+ }
+ .coming-top span:last-child{color:#f5f3df;letter-spacing:.12em}
+ .coming-cast{
+   position:absolute;inset:28px 8px 51px;display:flex;justify-content:center;align-items:center;overflow:hidden;z-index:0;
+ }
+ .coming-cast img{
+   width:clamp(56px,6.05vw,87px);height:clamp(56px,6.05vw,87px);object-fit:contain;
+   flex:none;margin-left:clamp(-33px,-2.35vw,-21px);filter:drop-shadow(0 3px 2px #0e191632);
+ }
+ .coming-cast img:first-child{margin-left:0}
+ .work .coming-project figcaption{z-index:2;padding:6px 15px 10px;grid-template-columns:1fr;background:linear-gradient(0deg,#22362efa, #263b31a0 80%,transparent)}
+ .work .coming-project figcaption strong{font-size:clamp(15px,1.24vw,20px);font-weight:800;line-height:1.15;letter-spacing:-.045em}
+ .work .coming-project figcaption small{color:#d8e6d9;font-size:clamp(9px,.85vw,12px)}
+ html[lang=en] .coming-project figcaption small{display:none}
+ @media(min-width:721px) and (max-height:760px){
+   .home{grid-template-rows:minmax(0,1.15fr) clamp(42px,6.5vh,51px) minmax(0,2.22fr) clamp(44px,7.3vh,58px)}
+   .hero h1{font-size:clamp(26px,min(3.7vw,6vh),46px)}html[lang=en] .hero h1{font-size:clamp(25px,min(3.5vw,5.8vh),44px)}
+   .work .project figcaption{padding:6px 11px 7px}
+   .coming-top{inset:7px 10px auto;font-size:8px}
+   .coming-cast{inset:17px 4px 35px}
+   .coming-cast img{width:60px;height:60px;margin-left:-24px}
+   .work .coming-project figcaption strong{font-size:clamp(12px,1.28vw,16px)}
+ }
+ @media(max-width:720px){
+   .home{grid-template-rows:minmax(0,1.1fr) 54px minmax(0,1.35fr) 75px}
+   .hero h1,html[lang=en] .hero h1{font-size:clamp(23px,6vw,40px)}
+   .hero-copy{padding:7px 0 3px}.hero .name{margin-top:3px}.hero .hero-cta{margin-top:3px}
+   .work{gap:7px;padding-block:7px}
+   .work .section-head{padding-bottom:4px}
+   .work .project-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:7px}
+   .work .project,.work .project:first-child,.work .project:nth-child(2){grid-column:auto;grid-row:auto}
+   .work .project:not(.mobile-visible){display:none}
+   .work .project figcaption{padding:5px 11px 7px}
+   .work .project figcaption strong{font-size:17px}.work .project figcaption small{font-size:10px}
+   .coming-top{inset:7px 11px auto;font-size:8px}
+   .coming-cast{inset:18px 3px 35px}
+   .coming-cast img{width:52px;height:52px;margin-left:-15px}
+   .work .coming-project figcaption strong{font-size:14px}
+   .work .coming-project figcaption small{font-size:9px}
+ }
+ @media(max-width:720px) and (max-height:650px){
+   .home{grid-template-rows:minmax(0,1.05fr) 48px minmax(0,1.28fr) 76px}
+   .hero h1,html[lang=en] .hero h1{font-size:clamp(21px,5.6vw,31px)}
+   .hero .intro{font-size:9px}.hero-copy{padding:5px 0 2px}
+   .work .project figcaption strong{font-size:15px}
+   .work .project figcaption small{font-size:9px}
+   .coming-cast{inset:12px 3px 28px}
+   .coming-cast img{width:44px;height:44px;margin-left:-14px}
+   .work .coming-project figcaption strong{font-size:12px}
+ }
+}
+</style>
+<style id="agent-impact-spotlight">/* Reordered portfolio: three-character spotlight, not a lineup. */
+@media screen{
+  .work .coming-project{
+    container-type:inline-size;
+    background:
+      radial-gradient(ellipse at 82% 45%,#82937b 0%,#587361 24%,#3b5a48 43%,#2b4237 65%,#23362d 100%);
+    border-color:#526b54;
+    box-shadow:0 2px 8px #18261e18;
+  }
+  .work .coming-project::after{
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(90deg,#24382ef0 0%,#24382edb 26%,#24382e8c 43%,#24382e00 61%);
+  }
+  .coming-top{
+    inset:12px auto auto 15px;z-index:3;display:block;
+    color:#d3e4d0;font-size:clamp(8px,.77vw,10px);letter-spacing:.19em;line-height:1;
+  }
+  .coming-top span:last-child{color:inherit;letter-spacing:inherit}
+  .coming-cast{
+    position:absolute;inset:0;display:block;overflow:hidden;z-index:0;pointer-events:none;
+  }
+  .coming-cast img{
+    display:block;position:absolute;height:auto;object-fit:contain;margin:0;
+    filter:drop-shadow(0 7px 5px #12231a45);
+  }
+  .coming-cast img:nth-child(1){width:37%;left:42%;bottom:14%;z-index:1}
+  .coming-cast img:nth-child(2){width:36%;right:-4%;bottom:13%;z-index:1}
+  .coming-cast img:nth-child(3){width:41%;left:56%;bottom:-3%;z-index:2}
+  .work .coming-project figcaption{
+    inset:25px auto 8px 0;max-width:59%;z-index:3;background:none;
+    display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+    gap:4px;padding:8px 0 18px 15px;
+  }
+  .work .coming-project figcaption strong{
+    font-size:clamp(15px,1.47vw,22px);font-weight:800;line-height:1.08;letter-spacing:-.047em;
+    color:#fffefa;text-shadow:0 1px 4px #15241b80;white-space:pre-line;
+  }
+  .work .coming-project figcaption small{
+    font-size:clamp(8px,.8vw,11px);color:#d6e4d5;line-height:1.25;white-space:normal;font-weight:500;
+  }
+  .coming-status{
+    position:absolute;left:15px;bottom:11px;z-index:3;color:#e8ecd9;font-size:9px;
+    line-height:1;font-weight:800;letter-spacing:.15em;display:flex;gap:5px;align-items:center;
+  }
+  .coming-status::before{content:"";width:5px;height:5px;border-radius:50%;background:#d5e7b8;box-shadow:0 0 5px #bbdbac62}
+  @media(min-width:721px) and (max-height:760px){
+    .coming-top{inset:8px auto auto 11px;font-size:8px}
+    .work .coming-project figcaption{inset:17px auto 7px 0;padding:5px 0 13px 11px;gap:2px}
+    .work .coming-project figcaption strong{font-size:clamp(13px,1.38vw,19px)}
+    .work .coming-project figcaption small{font-size:9px}
+    .coming-status{left:11px;bottom:8px;font-size:8px}
+    .coming-cast img:nth-child(1){width:32%;left:46%;bottom:8%}
+    .coming-cast img:nth-child(2){width:31%;right:-3%;bottom:8%}
+    .coming-cast img:nth-child(3){width:36%;left:59%;bottom:-9%}
+  }
+  @media(max-width:720px){
+    .coming-top{inset:7px auto auto 11px;font-size:8px}
+    .work .coming-project figcaption{inset:17px auto 5px 0;padding:4px 0 13px 11px;gap:2px;max-width:62%}
+    .work .coming-project figcaption strong{font-size:15px}
+    .work .coming-project figcaption small{font-size:8px}
+    .coming-status{left:11px;bottom:7px;font-size:8px}
+    .coming-cast img:nth-child(1){width:30%;left:48%;bottom:8%}
+    .coming-cast img:nth-child(2){width:29%;right:-2%;bottom:8%}
+    .coming-cast img:nth-child(3){width:34%;left:61%;bottom:-12%}
+  }
+}
+</style>
+<style id="artwork-refinement">/* Updated, scene-based artwork; layout and original project links remain unchanged. */
+@media screen{
+  .work .coming-project{background:#24362e;border-color:#4f6656}
+  .work .coming-project::after{
+    background:linear-gradient(90deg,rgba(14,28,20,.33) 0%,rgba(14,28,20,.18) 34%,rgba(14,28,20,.02) 58%,transparent 100%);
+  }
+  .coming-cast img:nth-child(1){
+    width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center;filter:none;z-index:0;
+  }
+  .work .coming-project figcaption strong{font-size:clamp(15px,1.47vw,22px)}
+  .work .project[data-project="kbeauty"] .visual .new-beauty-art{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;
+    display:block;transition:transform .25s ease;
+  }
+  .work .project[data-project="kbeauty"]:hover .new-beauty-art{transform:scale(1.025)}
+  .work .project[data-project="kbeauty"]::before{
+    background:linear-gradient(180deg,transparent 30%,rgba(20,25,19,.08) 48%,rgba(17,24,20,.60) 78%,rgba(17,24,20,.94) 100%);
+  }
+}
+
+@media screen{
+ .work .project[data-project="exws"] .new-warehouse-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .25s ease}
+ .work .project[data-project="exws"]:hover .new-warehouse-art{transform:scale(1.025)}
+}
+</style>
 </head>
 <body>
 <div class="app frame">
@@ -376,10 +562,10 @@ const UI={
   metrics:[{v:S('35년','35 yrs'),l:S('산업 현장 경험','Industrial experience'),target:'about'},{v:S('3.5억 원','₩350M'),l:S('ExWS 연간 노무비 절감','ExWS annual labor savings'),target:'exws'},{v:S('31,569건','31,569'),l:S('K-Beauty 통합 성분 데이터','K-Beauty integrated records'),target:'kbeauty'}],
   projects:[
     {id:'viget',title:'VIGET',sub:S('AI 이미지 제작 서비스 · 1,338개 템플릿','AI image creation · 1,338 templates'),alt:S('VIGET 홈과 스튜디오 화면 시안','VIGET home and studio design showcase'),crop:[28,646,640,253]},
-    {id:'exws',title:'ExWS',sub:S('무선 자재관리 시스템 · 연 3.5억 원 절감','Wireless inventory · ₩350M annual savings'),alt:S('무선 단말기를 사용한 산업 창고 콘셉트 이미지','Concept illustration of warehouse with wireless terminal'),crop:[690,646,368,253]},
-    {id:'kbeauty',title:'K-Beauty',sub:S('화장품 성분 검색·분석','Cosmetic ingredient search and analysis'),alt:S('화장품 성분 표본 콘셉트 이미지','Cosmetic ingredient sample concept image'),crop:[28,981,335,195]},
+    {id:'python',title:'Python',sub:S('주문·도서 관리 프로그램','Ordering and library management'),alt:S('도서관리 및 카페 주문 프로그램 시안','Library and café ordering software showcase'),crop:[722,981,338,195]},
     {id:'nanobanana',title:'NanoBanana',sub:S('9,504+ 프롬프트','9,504+ prompts'),alt:S('AI 이미지 갤러리 콘셉트','AI image gallery concept'),crop:[380,981,322,195]},
-    {id:'python',title:'Python',sub:S('주문·도서 관리 프로그램','Ordering and library management'),alt:S('도서관리 및 카페 주문 프로그램 시안','Library and café ordering software showcase'),crop:[722,981,338,195]}
+    {id:'kbeauty',title:'K-Beauty',sub:S('화장품 성분 검색·분석','Cosmetic ingredient search and analysis'),alt:S('스킨케어 세럼과 원료를 표현한 뷰티 화보 이미지','Skincare beauty editorial featuring cosmetic serums and ingredients'),crop:[28,981,335,195]},
+    {id:'exws',title:'ExWS',sub:S('무선 자재관리 시스템 · 연 3.5억 원 절감','Wireless inventory · ₩350M annual savings'),alt:S('무선 신호와 데이터 흐름이 데이터베이스로 연결되는 추상 기술 아트워크','Abstract technology artwork of wireless signals and data streams converging into a database'),crop:[690,646,368,253]}
   ],
   method:S('일하는 방식','How I work'),
   steps:[S('문제 확인','Identify issue'),S('처리 순서 결정','Define flow'),S('데이터 설계','Design data'),S('결과 검증','Verify results')],
@@ -409,10 +595,10 @@ function renderHome(){
  $('heroArt').setAttribute('aria-label',tx(UI.heroAlt));crop($('heroArt'),[425,76,661,392]);
  $('metrics').replaceChildren(...UI.metrics.map(m=>{const a=routeLink(m.target,'','metric');a.append(el('strong','',m.v),el('span','',m.l));return a}));
  $('workHeading').textContent=tx(UI.nav.work);$('selectedWork').textContent=tx(UI.selected);
- $('projectGrid').replaceChildren(...UI.projects.map(p=>{
+ $('projectGrid').replaceChildren(makeComingCard(),...UI.projects.map(p=>{
     const a=routeLink(p.id,'','project');a.dataset.project=p.id;
     a.setAttribute('aria-label',p.title+' · '+tx(p.sub));
-    const visual=el('div','visual');visual.setAttribute('role','img');visual.setAttribute('aria-label',tx(p.alt));visual.append(el('span','crop'));crop(visual,p.crop);
+    const visual=el('div','visual');visual.setAttribute('role','img');visual.setAttribute('aria-label',tx(p.alt));if(p.id==='kbeauty'){const photo=el('img','new-beauty-art');photo.src='art/kbeauty-editorial.png';photo.alt='';visual.append(photo)}else if(p.id==='exws'){const photo=el('img','new-warehouse-art');photo.src='art/exws-warehouse-data.png';photo.alt='';visual.append(photo)}else{visual.append(el('span','crop'));crop(visual,p.crop)}
     const cap=el('figcaption');cap.append(el('strong','',p.title),el('small','',p.sub),arrow());
     a.append(visual,cap);return a
  }));
@@ -422,6 +608,15 @@ function renderHome(){
  $('mobilePrev').setAttribute('aria-label',tx(UI.previousProjects));$('mobileNext').setAttribute('aria-label',tx(UI.nextProjects));
  $('closeSheet').setAttribute('aria-label',tx(UI.close));$('prevLabel').textContent=tx(UI.previous);$('nextLabel').textContent=tx(UI.next);
  renderMobileGroup();
+}
+function makeComingCard(){
+ const card=el('article','project coming-project');
+ card.dataset.project='coming';card.setAttribute('aria-label','ALL DAY AGENT · Imagine a Team That Never Sleeps. · COMING SOON');
+ const top=el('div','coming-top');top.append(el('span','','ALL DAY AGENT'));
+ const cast=el('div','coming-cast');cast.setAttribute('aria-hidden','true');
+ const scene=document.createElement('img');scene.src='art/agent-office.png';scene.alt='';cast.append(scene);
+ const cap=el('figcaption');cap.append(el('strong','','Imagine a Team\nThat Never Sleeps.'),el('small','','잠들지 않는 당신의 팀을 상상하라.'));
+ const status=el('div','coming-status','COMING SOON');card.append(top,cast,cap,status);return card;
 }
 function renderMobileGroup(){
  const first=state.mobileGroup*2;document.querySelectorAll('.project').forEach((p,i)=>p.classList.toggle('mobile-visible',i>=first&&i<first+2));
